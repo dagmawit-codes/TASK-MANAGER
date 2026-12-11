@@ -1,1 +1,0 @@
-it contains output images of index.html
