@@ -1,26 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow - Personal Task Manager</title>
-
-    <!-- External CSS stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <!-- Header Section -->
     <header class="site-header">
-
         <div class="header-content">
             <h1>TaskFlow</h1>
             <p>Your Personal Task Manager</p>
         </div>
-
-        <!-- Navigation -->
         <nav class="navbar">
             <ul class="nav-links">
                 <li><a href="#dashboard">Dashboard</a></li>
@@ -29,19 +20,13 @@
                 <li><a href="#about">About</a></li>
             </ul>
         </nav>
-
-        <!-- User Profile -->
         <section class="user-profile">
             <h2>User Profile</h2>
             <p>Welcome!</p>
             <p>Check how many tasks are done.</p>
         </section>
-
     </header>
-
     <main>
-
-        <!-- Dashboard Section -->
         <section id="dashboard" class="dashboard">
 
             <h2>Dashboard Overview</h2>
@@ -67,15 +52,9 @@
                     <h3>Overdue Tasks</h3>
                     <p>3</p>
                 </article>
-
             </div>
-
         </section>
-
-        <!-- Main Content: Task Form and Task List -->
         <div class="main-content">
-
-            <!-- Create Task Section -->
             <section id="create-task" class="task-form-section">
 
                 <h2>Create New Task</h2>
@@ -148,24 +127,15 @@
                             value="yes">
                         <label for="reminder">Set Task Reminder</label>
                     </div>
-
                     <button type="submit" class="submit-button">
                         Submit Task
                     </button>
-
                 </form>
-
             </section>
-
-            <!-- My Tasks Section -->
             <section id="tasks" class="tasks-section">
-
                 <h2>My Tasks</h2>
-
                 <div class="table-container">
-
                     <table class="task-table">
-
                         <thead>
                             <tr>
                                 <th>Task Title</th>
@@ -178,9 +148,7 @@
                                 <th>Actions</th>
                             </tr>
                         </thead>
-
                         <tbody>
-
                             <tr>
                                 <td>Study HTML</td>
                                 <td>Practice HTML fundamentals</td>
@@ -265,60 +233,39 @@
                                     <button type="button" class="delete-button">Delete</button>
                                 </td>
                             </tr>
-
                         </tbody>
-
                     </table>
-
                 </div>
-
             </section>
-
         </div>
-
-        <!-- Categories Section -->
         <section id="categories" class="categories-section">
-
             <h2>Task Categories</h2>
-
             <div class="categories-container">
-
                 <article class="category-card">
                     <h3>Personal</h3>
                     <p>Daily activities and personal responsibilities.</p>
                 </article>
-
                 <article class="category-card">
                     <h3>Education</h3>
                     <p>Assignments, studying, and academic activities.</p>
                 </article>
-
                 <article class="category-card">
                     <h3>Work</h3>
                     <p>Professional tasks and work-related responsibilities.</p>
                 </article>
-
                 <article class="category-card">
                     <h3>Health</h3>
                     <p>Exercise, fitness, and health-related activities.</p>
                 </article>
-
                 <article class="category-card">
                     <h3>Other</h3>
                     <p>Activities that do not belong to the categories above.</p>
                 </article>
-
             </div>
-
         </section>
-
-        <!-- Search and Filter Section -->
         <section id="search-filter" class="search-section">
-
             <h2>Search and Filter Tasks</h2>
-
             <form action="#" method="get" class="search-form">
-
                 <div class="form-group">
                     <label for="search-task">Search Task</label>
                     <input
@@ -327,7 +274,6 @@
                         name="search-task"
                         placeholder="Search by task name">
                 </div>
-
                 <div class="form-group">
                     <label for="filter-category">Filter by Category</label>
                     <select id="filter-category" name="filter-category">
@@ -339,7 +285,6 @@
                         <option value="other">Other</option>
                     </select>
                 </div>
-
                 <div class="form-group">
                     <label for="filter-status">Filter by Status</label>
                     <select id="filter-status" name="filter-status">
@@ -349,46 +294,29 @@
                         <option value="completed">Completed</option>
                     </select>
                 </div>
-
                 <button type="submit" class="search-button">
                     Search Tasks
                 </button>
-
             </form>
-
         </section>
-
-        <!-- About Section -->
         <section id="about" class="about-section">
-
             <h2>About TaskFlow</h2>
-
             <p>
                 TaskFlow is a step-by-step process that shows
                 how a user completes a specific task in a system.
             </p>
-
         </section>
-
     </main>
-
-    <!-- Footer Section -->
     <footer class="site-footer">
-
         <h2>TaskFlow</h2>
-
         <p>&copy; 2026 TaskFlow. All rights reserved.</p>
-
         <p>Developed by Dagmawit Tamrat</p>
-
         <p>
             Contact:
             <a href="mailto:dagmawittamrat85@gmail.com">
                 dagmawittamrat85@gmail.com
             </a>
         </p>
-
     </footer>
-
 </body>
 </html>
